@@ -1,10 +1,10 @@
 ---
 name: ai-model-finder
-description: Find and compare AI models for a user's task across text, coding, reasoning, image, video, audio, speech, embeddings, and multimodal use cases. Research current availability, pricing, free tiers, capabilities, limits, and benchmarks, then recommend the best-fit free, budget, and premium options. Use when someone asks which AI model or provider to choose, compare, or pay for.
+description: >-Find, compare and choose the right AI model or provider for any task (text, coding, reasoning, image, video, audio, speech, embeddings, multimodal). Use when the user asks which AI model to use, the best or cheapest model for a task, a free or open-source LLM, an alternative to GPT, Claude or Gemini, whether a model can run locally, how much a model will cost per month, or how to compare providers, pricing, context limits, licensing and benchmarks. Researches current availability and pricing, estimates real costs, scores fit, and recommends the best free, budget and premium options. Do not use for general chatbot questions or for fine-tuning and training help.
 license: MIT
 compatibility: Works with Agent Skills-compatible coding agents. Live research requires web search or network access; optional Python scripts use the public OpenRouter and Hugging Face APIs.
 metadata:
-  author: community
+  author: elytra0
   version: "1.0.0"
 ---
 
